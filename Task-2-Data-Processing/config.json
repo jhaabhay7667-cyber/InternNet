@@ -1,0 +1,6 @@
+
+{
+    "currency": "INR",
+    "input_file": "data/expenses.csv",
+    "output_file": "output/expense_report.txt"
+}
