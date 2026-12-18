@@ -1,0 +1,8 @@
+
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+expenses.db
+expense_manager.log
+expense_report.csv
